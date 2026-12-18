@@ -1,2 +1,11 @@
+User-agent: WhatsApp
+User-agent: facebookexternalhit
+User-agent: Facebot
+Allow: /$
+Allow: /index.html
+Allow: /workspace.html
+Allow: /client-login.html
+Disallow: /
+
 User-agent: *
 Disallow: /
